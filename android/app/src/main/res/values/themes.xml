@@ -1,0 +1,4 @@
+<resources>
+    <style name="Theme.SwiftPlus" parent="android:Theme.Material.Light.NoActionBar" />
+    <style name="Theme.SwiftPlusTV" parent="android:Theme.Material.Light.NoActionBar" />
+</resources>

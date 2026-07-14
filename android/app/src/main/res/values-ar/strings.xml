@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Swift+</string>
+    <string name="select_language">اختر اللغة</string>
+    <string name="english">الإنجليزية</string>
+    <string name="arabic">العربية</string>
+    <string name="error_generic">حدث خطأ غير معروف.</string>
+</resources>

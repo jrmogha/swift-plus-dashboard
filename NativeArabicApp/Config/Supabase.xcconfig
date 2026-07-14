@@ -1,0 +1,7 @@
+// Sanitized Supabase build settings.
+// Put real local values in Supabase.local.xcconfig, which is ignored by git.
+
+SUPABASE_URL =
+SUPABASE_ANON_KEY =
+
+#include? "Supabase.local.xcconfig"

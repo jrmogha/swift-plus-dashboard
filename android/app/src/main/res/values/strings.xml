@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Swift+</string>
+    <string name="select_language">Select Language</string>
+    <string name="english">English</string>
+    <string name="arabic">Arabic</string>
+    <string name="error_generic">An unknown error occurred.</string>
+</resources>
